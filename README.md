@@ -1,5 +1,3 @@
-# TaskBuddy
-
 🚀 **TaskBuddy** is a task management web application built using ReactJS and Vite. It helps users organize daily tasks efficiently — add, update, delete, track completion progress, and clear all tasks with one click!
 
 ## Features
